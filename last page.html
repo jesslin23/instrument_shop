@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Done</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+        * {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        header {
+            background-color: #7895CB;
+            color: #C5DFF8;
+            text-align: center;
+            padding: 10px;
+            color: black;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 500px;
+            padding: 20px;
+        }
+        .transaction-box {
+            background-color: #C5DFF8;
+            border: 3px solid grey;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+        h2 {
+            color: #191825e8;
+        }
+        p {
+            font-size: 18px;
+        }
+        .success-icon {
+            font-size: 100px;
+            color: green;
+        }
+        .home-link {
+            text-decoration: none;
+            background-color: #191825e8;
+            color: #fff;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 30px;
+            margin-top: 20px;
+            display: inline-block;
+        }
+        .home-link:hover{
+            opacity: 0.5;
+            padding: 12px 32px 12px 32px;
+            cursor: pointer;
+
+        }
+       
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Transaction Successful</h2>
+    </header>
+    <div class="container">
+        <div class="transaction-box">
+            <i class="fa fa-check-circle success-icon"></i>
+            <h2>Payment Successful</h2>
+            <p>Thank you for your purchase.</p>
+            <p>Your transaction has been successfully processed.</p>
+            <div class="btn">
+                <a href="index.html" class="home-link">Return to Home</a>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

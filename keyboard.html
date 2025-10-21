@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+        * {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        header {
+            background-color: #7895CB;
+            color: #C5DFF8;
+            text-align: center;
+            padding: 10px;
+            color: black;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            margin-bottom: 50px;
+            background-color: #191825e8;
+        }
+        .product {
+            background-color: #C5DFF8;
+            border: 2px solid grey;
+            border-radius: 10px;
+            flex: 1;
+            padding: 10px;
+            text-align: center;
+            margin: 0 50px;
+        }
+        button {
+            background-color: #191825e8;
+            color: #fff;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 30px 10px 30px;
+            transition: 0.15s;
+            margin-bottom: 10px;
+        }
+        button:hover {
+            opacity: 0.5;
+            padding: 12px 32px 12px 32px;
+            cursor: pointer;
+        }
+        img {
+            transition: 0.5s;
+        }
+        .product:hover img {
+            width: 250px;
+            height: 300px;
+        }
+        .cart{
+            background-color: #C5DFF8;
+            border: 3px solid grey;
+            border-radius: 30px;
+            padding: 50px;
+            text-align: center;
+            height: 250px;
+            width: 250px;
+            align-items: center;
+            justify-content: center;
+            margin-left: 35%;
+            margin-bottom: 50px;
+          
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Keyboards:</h2>
+    </header>
+
+    <div class="container">
+        <div class="product">
+            <img src="./images/k1.jpeg" alt="K1" height="200px">
+            <div>
+                <h3>Yamaha PSR-I300 Portable Keyboard 61 Keys</h3>
+                <h4>RS:17,990</h4>
+                <button onclick="addToCart('Yamaha PSR-I300', 17990)">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <img src="./images/k3.jpg" alt="K3" height="200px">
+            <div>
+                <h3>Yamaha EZ-300 61-Key Portable Keyboard with Lighted Keys</h3>
+                <h4>RS:20,990</h4>
+                <button onclick="addToCart('Yamaha EZ-300 Keyboard', 20990)">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <img src="./images/k4.jpg" alt="K4" height="200px">
+            <div>
+                <h3>Yamaha PSR-E373 Portable Keyboard With 61 Keys</h3>
+                <h4>RS:15,490</h4>
+                <button onclick="addToCart('Yamaha PSR-E373 Keyboard', 15490)">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart" id="cart" style="display: none;">
+        <h2>Shopping Cart</h2>
+        <ul id="cart-list"></ul>
+        <p id="total-amount">Total Amount: RS 0</p>
+        <a href="./buy now.html"><button>Buy now</button></a>
+    </div>
+
+    <script>
+        const cart = [];
+        let totalAmount = 0;
+
+        function addToCart(productName, price) {
+            cart.push({ productName, price });
+            totalAmount += price;
+            showCart();
+        }
+
+        function showCart() {
+            const cartElement = document.getElementById('cart');
+            const cartList = document.getElementById('cart-list');
+            cartList.innerHTML = '';
+
+            for (const item of cart) {
+                const listItem = document.createElement('li');
+                listItem.textContent = `${item.productName}: RS ${item.price}`;
+                cartList.appendChild(listItem);
+            }
+
+            const totalAmountElement = document.getElementById('total-amount');
+            totalAmountElement.textContent = `Total Amount: RS ${totalAmount}`;
+
+            cartElement.style.display = 'block';
+        }
+    </script>
+</body>
+</html>

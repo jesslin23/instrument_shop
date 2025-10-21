@@ -1,0 +1,91 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+        * {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        header {
+            background-color: #7895CB;
+            color: #C5DFF8;
+            text-align: center;
+            padding: 10px;
+            color: black;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 500px;
+            padding: 20px;
+        }
+        .payment-form {
+            background-color: #C5DFF8;
+            border: 3px solid grey;
+            border-radius: 30px;
+            padding: 50px;
+            text-align: center;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+        }
+       
+        button {
+            background-color: #191825e8;
+            color: #fff;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 30px 10px 30px;
+            transition: 0.15s;
+            margin-bottom: 10px;
+        }
+        button:hover {
+            opacity: 0.5;
+            padding: 12px 32px 12px 32px;
+            cursor: pointer;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Payment Page</h2>
+    </header>
+   
+    <div class="container">
+        <div class="payment-form">
+            <h3>Enter your payment information:</h3>
+            <form action="./last page.html">
+                <label for="cardholderName">Cardholder Name:</label>
+                <input type="text" id="cardholderName" required><br>
+
+                <label for="cardNumber">Card Number:</label>
+                <input type="text" id="cardNumber" required><br>
+
+                <label for="expirationDate">Expiration Date:</label>
+                <input type="text" id="expirationDate" placeholder="MM/YY" required><br>
+
+                <label for="cvv">CVV:</label>
+                <input type="text" id="cvv" required><br>
+                <div class="btn">
+                    <a><button>Proceed</button></a>
+
+                </div>
+                
+            </form>
+        </div>
+    </div>
+</body>
+</html>
